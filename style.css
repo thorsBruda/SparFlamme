@@ -223,6 +223,36 @@ h1, h2, h3 { font-family: 'DM Serif Display', serif; font-weight: 400; line-heig
 }
 .trust-chip-icon svg { width: 18px; height: 18px; color: var(--flame); }
 
+/* ═══ VERSORGER-BANNER (läuft von links nach rechts, E.ON startet ganz links) ═══ */
+.versorger-strip { padding: 1.6rem 0 1.8rem; overflow: hidden; }
+.versorger-titel {
+    text-align: center; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--text-soft); margin: 0 1.5rem 1.2rem;
+}
+.versorger-band {
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+}
+.versorger-spur { display: flex; width: max-content; transform: translateX(-50%); animation: versorgerLauf 150s linear infinite; }
+.versorger-band:hover .versorger-spur { animation-play-state: paused; }
+.versorger-liste { display: flex; align-items: center; list-style: none; flex-shrink: 0; }
+.versorger-liste li { flex-shrink: 0; padding: 0 1.75rem; display: flex; align-items: center; }
+.versorger-liste img { height: 40px; width: auto; max-width: 150px; object-fit: contain; display: block; }
+.versorger-liste img.vl-gross { height: 60px; max-width: 170px; } /* Logos mit viel Leerraum in der Datei */
+@keyframes versorgerLauf { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+@media (max-width: 640px) {
+    .versorger-liste li { padding: 0 1.1rem; }
+    .versorger-liste img { height: 32px; max-width: 120px; }
+    .versorger-liste img.vl-gross { height: 48px; max-width: 136px; }
+    .versorger-spur { animation-duration: 110s; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .versorger-spur { animation: none; transform: none; }
+    .versorger-band { overflow-x: auto; }
+    .versorger-liste[aria-hidden] { display: none; }
+}
+
 /* ═══ SECTION BASICS ═══ */
 .sec { padding: 6rem 2rem; }
 .sec-tag {

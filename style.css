@@ -223,7 +223,7 @@ h1, h2, h3 { font-family: 'DM Serif Display', serif; font-weight: 400; line-heig
 }
 .trust-chip-icon svg { width: 18px; height: 18px; color: var(--flame); }
 
-/* ═══ VERSORGER-BANNER (läuft von links nach rechts, E.ON startet ganz links) ═══ */
+/* ═══ VERSORGER-BANNER (drei Text-Laufbänder; oben und unten von links nach rechts, Mitte gegenläufig; E.ON startet oben links) ═══ */
 .versorger-strip { padding: 1.6rem 0 1.8rem; overflow: hidden; }
 .versorger-titel {
     text-align: center; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
@@ -234,25 +234,25 @@ h1, h2, h3 { font-family: 'DM Serif Display', serif; font-weight: 400; line-heig
     -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
     mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
 }
-.versorger-spur { display: flex; width: max-content; transform: translateX(-50%); animation: versorgerLauf 150s linear infinite; }
-.versorger-band:hover .versorger-spur { animation-play-state: paused; }
+.versorger-band + .versorger-band { margin-top: 0.7rem; }
+.versorger-spur { display: flex; width: max-content; transform: translateX(-50%); animation: versorgerLauf 70s linear infinite; }
+.versorger-spur-gegen { animation-direction: reverse; }
+.versorger-strip:hover .versorger-spur { animation-play-state: paused; }
 .versorger-liste { display: flex; align-items: center; list-style: none; flex-shrink: 0; }
-.versorger-liste li { flex-shrink: 0; padding: 0 1.75rem; display: flex; align-items: center; }
-.versorger-liste img { height: 40px; width: auto; max-width: 150px; object-fit: contain; display: block; }
-.versorger-liste img.vl-gross { height: 60px; max-width: 170px; } /* Logos mit viel Leerraum in der Datei */
+.versorger-liste li {
+    flex-shrink: 0; white-space: nowrap; margin: 0 0.4rem; padding: 0.45rem 1.1rem;
+    font-size: 0.92rem; font-weight: 700; color: var(--navy); background: var(--cream-warm); border-radius: var(--r-pill);
+}
+.versorger-band:first-of-type .versorger-liste li:first-child { background: var(--flame); color: var(--white); }
 @keyframes versorgerLauf { from { transform: translateX(-50%); } to { transform: translateX(0); } }
 @media (max-width: 640px) {
-    .versorger-liste li { padding: 0 1.1rem; }
-    .versorger-liste img { height: 32px; max-width: 120px; }
-    .versorger-liste img.vl-gross { height: 48px; max-width: 136px; }
-    .versorger-spur { animation-duration: 110s; }
+    .versorger-liste li { font-size: 0.82rem; padding: 0.38rem 0.85rem; margin: 0 0.25rem; }
 }
 @media (prefers-reduced-motion: reduce) {
     .versorger-spur { animation: none; transform: none; }
     .versorger-band { overflow-x: auto; }
     .versorger-liste[aria-hidden] { display: none; }
 }
-
 .trust-strip-unten { border-top: none; }
 
 /* ═══ SECTION BASICS ═══ */

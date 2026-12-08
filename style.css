@@ -253,6 +253,8 @@ h1, h2, h3 { font-family: 'DM Serif Display', serif; font-weight: 400; line-heig
     .versorger-liste[aria-hidden] { display: none; }
 }
 
+.trust-strip-unten { border-top: none; }
+
 /* ═══ SECTION BASICS ═══ */
 .sec { padding: 6rem 2rem; }
 .sec-tag {

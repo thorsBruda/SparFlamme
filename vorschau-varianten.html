@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow"><title>Vorschau Versorger-Varianten</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+<style>
+body { padding-bottom: 4rem; }
+.vlabel { max-width: 1200px; margin: 3rem auto 0.8rem; padding: 0 1.5rem; font-size: 1rem; color: var(--navy); }
+.vlabel b { color: var(--flame); } .vlabel small { display: block; color: var(--text-soft); font-size: 0.82rem; }
+/* A */
+.vA { padding: 2rem 1.5rem 2.4rem; }
+.vA-top { display: flex; justify-content: center; margin-bottom: 1.6rem; } .vA-top img { height: 64px; }
+.vA-grid { list-style: none; max-width: 1150px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 1.6rem 1.8rem; align-items: center; }
+.vA-grid li { width: 118px; }
+.vA-grid li { display: flex; align-items: center; justify-content: center; height: 44px; }
+.vA-grid img { max-height: 34px; max-width: 100%; width: auto; object-fit: contain; filter: grayscale(1); opacity: 0.6; transition: filter .25s, opacity .25s; }
+.vA-grid img.vl-gross { max-height: 48px; }
+.vA-grid img:hover { filter: none; opacity: 1; }
+/* B */
+.vB .vB-1 { animation-duration: 80s; }
+.vB .vB-2 { animation-duration: 80s; animation-direction: reverse; }
+/* C */
+.vC { padding: 2rem 1.5rem 2.3rem; }
+.vC-top { text-align: center; margin-bottom: 0.9rem; }
+.vC-wrap { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.55rem 0.5rem; }
+.vC-pill { display: inline-block; padding: 0.38rem 0.95rem; border-radius: var(--r-pill); background: var(--cream-warm); color: var(--navy); font-size: 0.86rem; font-weight: 700; white-space: nowrap; }
+.vC-eon { background: var(--flame); color: #fff; font-size: 1.15rem; padding: 0.5rem 1.6rem; }
+/* D */
+.vD { background: var(--cream-warm); padding: 2rem 0 2.2rem; overflow: hidden; }
+.vD .versorger-liste li { padding: 0 0.6rem; }
+.vD-card { background: #fff; border-radius: var(--r-md); box-shadow: 0 4px 14px rgba(11,26,46,0.07); width: 170px; height: 84px; display: flex; align-items: center; justify-content: center; padding: 0 1.2rem; }
+.vD-card img { height: auto !important; max-height: 40px; max-width: 100% !important; }
+.vD-card img.vl-gross { max-height: 58px; }
+/* E */
+.vE { background: var(--navy); padding: 2.6rem 1.5rem 2.8rem; text-align: center; }
+.vE .versorger-titel { color: var(--flame-glow); }
+.vE-top { font-family: 'DM Serif Display', serif; font-size: 3rem; line-height: 1.1; color: var(--flame-light); margin-bottom: 0.9rem; }
+.vE-namen { max-width: 1100px; margin: 0 auto; font-family: 'DM Serif Display', serif; font-size: 1.35rem; line-height: 1.75; text-wrap: balance; }
+.vE-namen span { white-space: nowrap; margin: 0 0.55rem; color: rgba(255,255,255,0.92); }
+.vE-namen span:nth-child(3n+2) { color: rgba(255,255,255,0.5); }
+.vE-namen span:nth-child(5n) { color: var(--flame-glow); }
+@media (max-width: 640px) {
+ .vA-grid { gap: 1.1rem 1rem; } .vA-grid li { width: 96px; } .vA-top img { height: 48px; }
+ .vC-pill { font-size: 0.78rem; padding: 0.3rem 0.7rem; } .vC-eon { font-size: 1rem; }
+ .vD-card { width: 140px; height: 70px; }
+ .vE-top { font-size: 2.3rem; } .vE-namen { font-size: 1.05rem; } .vE-namen span { margin: 0 0.35rem; }
+}
+</style></head><body>
+<div class="vlabel" style="margin-top:1.5rem"><b>Vorschau</b> – fünf Varianten für den Versorger-Bereich</div>
+<div class="vlabel"><b>Variante A</b> – Logo-Raster<small>Alle Logos stehen still, E.ON groß oben in der Mitte. Logos grau, mit der Maus farbig.</small></div>
+<div class="trust-strip vA"><p class="versorger-titel">Wir vermitteln Tarife unter anderem von&nbsp;…</p>
+<div class="vA-top"><img src="versorger/eon.svg" alt="E.ON"></div>
+<ul class="vA-grid"><li><img class="" src="versorger/enbw.svg" alt="EnBW" title="EnBW"></li>
+<li><img class="" src="versorger/swm.svg" alt="SWM Stadtwerke München" title="SWM Stadtwerke München"></li>
+<li><img class="" src="versorger/mainova.svg" alt="Mainova" title="Mainova"></li>
+<li><img class="" src="versorger/enercity.svg" alt="enercity" title="enercity"></li>
+<li><img class="" src="versorger/ewe.svg" alt="EWE" title="EWE"></li>
+<li><img class="" src="versorger/elli.svg" alt="Elli" title="Elli"></li>
+<li><img class="" src="versorger/ostrom.svg" alt="Ostrom" title="Ostrom"></li>
+<li><img class="" src="versorger/badenova.svg" alt="badenova" title="badenova"></li>
+<li><img class="" src="versorger/new-energie.svg" alt="NEW Energie" title="NEW Energie"></li>
+<li><img class="" src="versorger/mark-e.svg" alt="Mark-E" title="Mark-E"></li>
+<li><img class="" src="versorger/eins.svg" alt="eins energie in sachsen" title="eins energie in sachsen"></li>
+<li><img class="" src="versorger/prokon.svg" alt="Prokon" title="Prokon"></li>
+<li><img class="" src="versorger/enni.svg" alt="ENNI" title="ENNI"></li>
+<li><img class="" src="versorger/evd.svg" alt="EVD EnergieVersorgung Deutschland" title="EVD EnergieVersorgung Deutschland"></li>
+<li><img class="" src="versorger/staedtische-werke-kassel.svg" alt="Städtische Werke Kassel" title="Städtische Werke Kassel"></li>
+<li><img class="" src="versorger/teag.svg" alt="TEAG Thüringer Energie" title="TEAG Thüringer Energie"></li>
+<li><img class="" src="versorger/rheinpower.svg" alt="R(H)EINPOWER" title="R(H)EINPOWER"></li>
+<li><img class="" src="versorger/lew.svg" alt="LEW Lechwerke" title="LEW Lechwerke"></li>
+<li><img class="" src="versorger/stadtwerke-duesseldorf.svg" alt="Stadtwerke Düsseldorf" title="Stadtwerke Düsseldorf"></li>
+<li><img class="" src="versorger/evm.svg" alt="Energieversorgung Mittelrhein" title="Energieversorgung Mittelrhein"></li>
+<li><img class="" src="versorger/energruen.svg" alt="Energrün" title="Energrün"></li>
+<li><img class="" src="versorger/wemag.svg" alt="WEMAG" title="WEMAG"></li>
+<li><img class="" src="versorger/e-wie-einfach.svg" alt="E WIE EINFACH" title="E WIE EINFACH"></li>
+<li><img class="" src="versorger/goldgas.svg" alt="goldgas" title="goldgas"></li>
+<li><img class="vl-gross" src="versorger/geno-energie.svg" alt="GENO Energie" title="GENO Energie"></li>
+<li><img class="vl-gross" src="versorger/dew21.svg" alt="DEW21" title="DEW21"></li>
+<li><img class="" src="versorger/rabot-energy.svg" alt="rabot.energy" title="rabot.energy"></li>
+<li><img class="vl-gross" src="versorger/energie-von-nebenan.svg" alt="Energie von nebenan" title="Energie von nebenan"></li>
+<li><img class="vl-gross" src="versorger/stadtwerke-augsburg.svg" alt="Stadtwerke Augsburg" title="Stadtwerke Augsburg"></li>
+<li><img class="" src="versorger/mivolta.svg" alt="mivolta" title="mivolta"></li>
+<li><img class="" src="versorger/prioenergie.svg" alt="prioenergie" title="prioenergie"></li>
+<li><img class="" src="versorger/green-planet-energy.svg" alt="Green Planet Energy" title="Green Planet Energy"></li>
+<li><img class="" src="versorger/wsw.svg" alt="WSW Energie &amp; Wasser" title="WSW Energie &amp; Wasser"></li>
+<li><img class="" src="versorger/gasag.svg" alt="GASAG" title="GASAG"></li>
+<li><img class="" src="versorger/swk.svg" alt="SWK Stadtwerke Krefeld" title="SWK Stadtwerke Krefeld"></li>
+<li><img class="" src="versorger/rhoenenergie-fulda.svg" alt="RhönEnergie Fulda" title="RhönEnergie Fulda"></li>
+<li><img class="" src="versorger/energy-market-solutions.svg" alt="Energy Market Solutions" title="Energy Market Solutions"></li>
+<li><img class="vl-gross" src="versorger/stadtwerke-troisdorf.svg" alt="Stadtwerke Troisdorf" title="Stadtwerke Troisdorf"></li>
+<li><img class="" src="versorger/sauber-energie.svg" alt="Sauber Energie" title="Sauber Energie"></li>
+<li><img class="vl-gross" src="versorger/savin.svg" alt="SAVIN" title="SAVIN"></li>
+<li><img class="" src="versorger/e-vita.svg" alt="E.VITA" title="E.VITA"></li>
+<li><img class="" src="versorger/polarstern.svg" alt="Polarstern" title="Polarstern"></li>
+<li><img class="" src="versorger/stadtwerke-dessau.png" alt="Stadtwerke Dessau" title="Stadtwerke Dessau"></li></ul></div>
+<div class="vlabel"><b>Variante B</b> – Zwei Logo-Bänder<small>Zwei Reihen, die gegeneinander laufen. E.ON startet oben links.</small></div>
+<div class="trust-strip versorger-strip vB"><p class="versorger-titel">Wir vermitteln Tarife unter anderem von&nbsp;…</p>
+<div class="versorger-band"><div class="versorger-spur vB-1"><ul class="versorger-liste"><li><img class="" src="versorger/eon.svg" alt="E.ON" title="E.ON"></li>
+<li><img class="" src="versorger/enbw.svg" alt="EnBW" title="EnBW"></li>
+<li><img class="" src="versorger/swm.svg" alt="SWM Stadtwerke München" title="SWM Stadtwerke München"></li>
+<li><img class="" src="versorger/mainova.svg" alt="Mainova" title="Mainova"></li>
+<li><img class="" src="versorger/enercity.svg" alt="enercity" title="enercity"></li>
+<li><img class="" src="versorger/ewe.svg" alt="EWE" title="EWE"></li>
+<li><img class="" src="versorger/elli.svg" alt="Elli" title="Elli"></li>
+<li><img class="" src="versorger/ostrom.svg" alt="Ostrom" title="Ostrom"></li>
+<li><img class="" src="versorger/badenova.svg" alt="badenova" title="badenova"></li>
+<li><img class="" src="versorger/new-energie.svg" alt="NEW Energie" title="NEW Energie"></li>
+<li><img class="" src="versorger/mark-e.svg" alt="Mark-E" title="Mark-E"></li>
+<li><img class="" src="versorger/eins.svg" alt="eins energie in sachsen" title="eins energie in sachsen"></li>
+<li><img class="" src="versorger/prokon.svg" alt="Prokon" title="Prokon"></li>
+<li><img class="" src="versorger/enni.svg" alt="ENNI" title="ENNI"></li>
+<li><img class="" src="versorger/evd.svg" alt="EVD EnergieVersorgung Deutschland" title="EVD EnergieVersorgung Deutschland"></li>
+<li><img class="" src="versorger/staedtische-werke-kassel.svg" alt="Städtische Werke Kassel" title="Städtische Werke Kassel"></li>
+<li><img class="" src="versorger/teag.svg" alt="TEAG Thüringer Energie" title="TEAG Thüringer Energie"></li>
+<li><img class="" src="versorger/rheinpower.svg" alt="R(H)EINPOWER" title="R(H)EINPOWER"></li>
+<li><img class="" src="versorger/lew.svg" alt="LEW Lechwerke" title="LEW Lechwerke"></li>
+<li><img class="" src="versorger/stadtwerke-duesseldorf.svg" alt="Stadtwerke Düsseldorf" title="Stadtwerke Düsseldorf"></li>
+<li><img class="" src="versorger/evm.svg" alt="Energieversorgung Mittelrhein" title="Energieversorgung Mittelrhein"></li>
+<li><img class="" src="versorger/energruen.svg" alt="Energrün" title="Energrün"></li></ul><ul class="versorger-liste" aria-hidden="true"><li><img class="" src="versorger/eon.svg" alt="" title="E.ON"></li>
+<li><img class="" src="versorger/enbw.svg" alt="" title="EnBW"></li>
+<li><img class="" src="versorger/swm.svg" alt="" title="SWM Stadtwerke München"></li>
+<li><img class="" src="versorger/mainova.svg" alt="" title="Mainova"></li>
+<li><img class="" src="versorger/enercity.svg" alt="" title="enercity"></li>
+<li><img class="" src="versorger/ewe.svg" alt="" title="EWE"></li>
+<li><img class="" src="versorger/elli.svg" alt="" title="Elli"></li>
+<li><img class="" src="versorger/ostrom.svg" alt="" title="Ostrom"></li>
+<li><img class="" src="versorger/badenova.svg" alt="" title="badenova"></li>
+<li><img class="" src="versorger/new-energie.svg" alt="" title="NEW Energie"></li>
+<li><img class="" src="versorger/mark-e.svg" alt="" title="Mark-E"></li>
+<li><img class="" src="versorger/eins.svg" alt="" title="eins energie in sachsen"></li>
+<li><img class="" src="versorger/prokon.svg" alt="" title="Prokon"></li>
+<li><img class="" src="versorger/enni.svg" alt="" title="ENNI"></li>
+<li><img class="" src="versorger/evd.svg" alt="" title="EVD EnergieVersorgung Deutschland"></li>
+<li><img class="" src="versorger/staedtische-werke-kassel.svg" alt="" title="Städtische Werke Kassel"></li>
+<li><img class="" src="versorger/teag.svg" alt="" title="TEAG Thüringer Energie"></li>
+<li><img class="" src="versorger/rheinpower.svg" alt="" title="R(H)EINPOWER"></li>
+<li><img class="" src="versorger/lew.svg" alt="" title="LEW Lechwerke"></li>
+<li><img class="" src="versorger/stadtwerke-duesseldorf.svg" alt="" title="Stadtwerke Düsseldorf"></li>
+<li><img class="" src="versorger/evm.svg" alt="" title="Energieversorgung Mittelrhein"></li>
+<li><img class="" src="versorger/energruen.svg" alt="" title="Energrün"></li></ul></div></div><div style="height:1.4rem"></div><div class="versorger-band"><div class="versorger-spur vB-2"><ul class="versorger-liste"><li><img class="" src="versorger/wemag.svg" alt="WEMAG" title="WEMAG"></li>
+<li><img class="" src="versorger/e-wie-einfach.svg" alt="E WIE EINFACH" title="E WIE EINFACH"></li>
+<li><img class="" src="versorger/goldgas.svg" alt="goldgas" title="goldgas"></li>
+<li><img class="vl-gross" src="versorger/geno-energie.svg" alt="GENO Energie" title="GENO Energie"></li>
+<li><img class="vl-gross" src="versorger/dew21.svg" alt="DEW21" title="DEW21"></li>
+<li><img class="" src="versorger/rabot-energy.svg" alt="rabot.energy" title="rabot.energy"></li>
+<li><img class="vl-gross" src="versorger/energie-von-nebenan.svg" alt="Energie von nebenan" title="Energie von nebenan"></li>
+<li><img class="vl-gross" src="versorger/stadtwerke-augsburg.svg" alt="Stadtwerke Augsburg" title="Stadtwerke Augsburg"></li>
+<li><img class="" src="versorger/mivolta.svg" alt="mivolta" title="mivolta"></li>
+<li><img class="" src="versorger/prioenergie.svg" alt="prioenergie" title="prioenergie"></li>
+<li><img class="" src="versorger/green-planet-energy.svg" alt="Green Planet Energy" title="Green Planet Energy"></li>
+<li><img class="" src="versorger/wsw.svg" alt="WSW Energie &amp; Wasser" title="WSW Energie &amp; Wasser"></li>
+<li><img class="" src="versorger/gasag.svg" alt="GASAG" title="GASAG"></li>
+<li><img class="" src="versorger/swk.svg" alt="SWK Stadtwerke Krefeld" title="SWK Stadtwerke Krefeld"></li>
+<li><img class="" src="versorger/rhoenenergie-fulda.svg" alt="RhönEnergie Fulda" title="RhönEnergie Fulda"></li>
+<li><img class="" src="versorger/energy-market-solutions.svg" alt="Energy Market Solutions" title="Energy Market Solutions"></li>
+<li><img class="vl-gross" src="versorger/stadtwerke-troisdorf.svg" alt="Stadtwerke Troisdorf" title="Stadtwerke Troisdorf"></li>
+<li><img class="" src="versorger/sauber-energie.svg" alt="Sauber Energie" title="Sauber Energie"></li>
+<li><img class="vl-gross" src="versorger/savin.svg" alt="SAVIN" title="SAVIN"></li>
+<li><img class="" src="versorger/e-vita.svg" alt="E.VITA" title="E.VITA"></li>
+<li><img class="" src="versorger/polarstern.svg" alt="Polarstern" title="Polarstern"></li>
+<li><img class="" src="versorger/stadtwerke-dessau.png" alt="Stadtwerke Dessau" title="Stadtwerke Dessau"></li></ul><ul class="versorger-liste" aria-hidden="true"><li><img class="" src="versorger/wemag.svg" alt="" title="WEMAG"></li>
+<li><img class="" src="versorger/e-wie-einfach.svg" alt="" title="E WIE EINFACH"></li>
+<li><img class="" src="versorger/goldgas.svg" alt="" title="goldgas"></li>
+<li><img class="vl-gross" src="versorger/geno-energie.svg" alt="" title="GENO Energie"></li>
+<li><img class="vl-gross" src="versorger/dew21.svg" alt="" title="DEW21"></li>
+<li><img class="" src="versorger/rabot-energy.svg" alt="" title="rabot.energy"></li>
+<li><img class="vl-gross" src="versorger/energie-von-nebenan.svg" alt="" title="Energie von nebenan"></li>
+<li><img class="vl-gross" src="versorger/stadtwerke-augsburg.svg" alt="" title="Stadtwerke Augsburg"></li>
+<li><img class="" src="versorger/mivolta.svg" alt="" title="mivolta"></li>
+<li><img class="" src="versorger/prioenergie.svg" alt="" title="prioenergie"></li>
+<li><img class="" src="versorger/green-planet-energy.svg" alt="" title="Green Planet Energy"></li>
+<li><img class="" src="versorger/wsw.svg" alt="" title="WSW Energie &amp; Wasser"></li>
+<li><img class="" src="versorger/gasag.svg" alt="" title="GASAG"></li>
+<li><img class="" src="versorger/swk.svg" alt="" title="SWK Stadtwerke Krefeld"></li>
+<li><img class="" src="versorger/rhoenenergie-fulda.svg" alt="" title="RhönEnergie Fulda"></li>
+<li><img class="" src="versorger/energy-market-solutions.svg" alt="" title="Energy Market Solutions"></li>
+<li><img class="vl-gross" src="versorger/stadtwerke-troisdorf.svg" alt="" title="Stadtwerke Troisdorf"></li>
+<li><img class="" src="versorger/sauber-energie.svg" alt="" title="Sauber Energie"></li>
+<li><img class="vl-gross" src="versorger/savin.svg" alt="" title="SAVIN"></li>
+<li><img class="" src="versorger/e-vita.svg" alt="" title="E.VITA"></li>
+<li><img class="" src="versorger/polarstern.svg" alt="" title="Polarstern"></li>
+<li><img class="" src="versorger/stadtwerke-dessau.png" alt="" title="Stadtwerke Dessau"></li></ul></div></div></div>
+<div class="vlabel"><b>Variante C</b> – Namen als Schildchen<small>Nur Text, E.ON orange oben in der Mitte.</small></div>
+<div class="trust-strip vC"><p class="versorger-titel">Wir vermitteln Tarife unter anderem von&nbsp;…</p>
+<div class="vC-top"><span class="vC-pill vC-eon">E.ON</span></div>
+<div class="vC-wrap"><span class="vC-pill">EnBW</span><span class="vC-pill">SWM</span><span class="vC-pill">Mainova</span><span class="vC-pill">enercity</span><span class="vC-pill">EWE</span><span class="vC-pill">Elli</span><span class="vC-pill">Ostrom</span><span class="vC-pill">badenova</span><span class="vC-pill">NEW Energie</span><span class="vC-pill">Mark-E</span><span class="vC-pill">eins energie in sachsen</span><span class="vC-pill">Prokon</span><span class="vC-pill">ENNI</span><span class="vC-pill">EVD</span><span class="vC-pill">Städtische Werke Kassel</span><span class="vC-pill">TEAG</span><span class="vC-pill">R(H)EINPOWER</span><span class="vC-pill">LEW Lechwerke</span><span class="vC-pill">Stadtwerke Düsseldorf</span><span class="vC-pill">evm</span><span class="vC-pill">Energrün</span><span class="vC-pill">WEMAG</span><span class="vC-pill">E WIE EINFACH</span><span class="vC-pill">goldgas</span><span class="vC-pill">GENO Energie</span><span class="vC-pill">DEW21</span><span class="vC-pill">rabot.energy</span><span class="vC-pill">Energie von nebenan</span><span class="vC-pill">Stadtwerke Augsburg</span><span class="vC-pill">mivolta</span><span class="vC-pill">prioenergie</span><span class="vC-pill">Green Planet Energy</span><span class="vC-pill">WSW</span><span class="vC-pill">GASAG</span><span class="vC-pill">SWK Krefeld</span><span class="vC-pill">RhönEnergie Fulda</span><span class="vC-pill">Energy Market Solutions</span><span class="vC-pill">Stadtwerke Troisdorf</span><span class="vC-pill">Sauber Energie</span><span class="vC-pill">SAVIN</span><span class="vC-pill">E.VITA</span><span class="vC-pill">Polarstern</span><span class="vC-pill">Stadtwerke Dessau</span></div></div>
+<div class="vlabel"><b>Variante D</b> – Logo-Karten<small>Laufband wie jetzt, aber jedes Logo auf einer weißen Karte vor warmem Hintergrund.</small></div>
+<div class="vD"><p class="versorger-titel">Wir vermitteln Tarife unter anderem von&nbsp;…</p>
+<div class="versorger-band"><div class="versorger-spur"><ul class="versorger-liste"><li><div class="vD-card"><img class="" src="versorger/eon.svg" alt="E.ON" title="E.ON"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/enbw.svg" alt="EnBW" title="EnBW"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/swm.svg" alt="SWM Stadtwerke München" title="SWM Stadtwerke München"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/mainova.svg" alt="Mainova" title="Mainova"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/enercity.svg" alt="enercity" title="enercity"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/ewe.svg" alt="EWE" title="EWE"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/elli.svg" alt="Elli" title="Elli"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/ostrom.svg" alt="Ostrom" title="Ostrom"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/badenova.svg" alt="badenova" title="badenova"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/new-energie.svg" alt="NEW Energie" title="NEW Energie"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/mark-e.svg" alt="Mark-E" title="Mark-E"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/eins.svg" alt="eins energie in sachsen" title="eins energie in sachsen"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/prokon.svg" alt="Prokon" title="Prokon"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/enni.svg" alt="ENNI" title="ENNI"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/evd.svg" alt="EVD EnergieVersorgung Deutschland" title="EVD EnergieVersorgung Deutschland"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/staedtische-werke-kassel.svg" alt="Städtische Werke Kassel" title="Städtische Werke Kassel"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/teag.svg" alt="TEAG Thüringer Energie" title="TEAG Thüringer Energie"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/rheinpower.svg" alt="R(H)EINPOWER" title="R(H)EINPOWER"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/lew.svg" alt="LEW Lechwerke" title="LEW Lechwerke"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/stadtwerke-duesseldorf.svg" alt="Stadtwerke Düsseldorf" title="Stadtwerke Düsseldorf"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/evm.svg" alt="Energieversorgung Mittelrhein" title="Energieversorgung Mittelrhein"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/energruen.svg" alt="Energrün" title="Energrün"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/wemag.svg" alt="WEMAG" title="WEMAG"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/e-wie-einfach.svg" alt="E WIE EINFACH" title="E WIE EINFACH"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/goldgas.svg" alt="goldgas" title="goldgas"></div></li>
+<li><div class="vD-card"><img class="vl-gross" src="versorger/geno-energie.svg" alt="GENO Energie" title="GENO Energie"></div></li>
+<li><div class="vD-card"><img class="vl-gross" src="versorger/dew21.svg" alt="DEW21" title="DEW21"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/rabot-energy.svg" alt="rabot.energy" title="rabot.energy"></div></li>
+<li><div class="vD-card"><img class="vl-gross" src="versorger/energie-von-nebenan.svg" alt="Energie von nebenan" title="Energie von nebenan"></div></li>
+<li><div class="vD-card"><img class="vl-gross" src="versorger/stadtwerke-augsburg.svg" alt="Stadtwerke Augsburg" title="Stadtwerke Augsburg"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/mivolta.svg" alt="mivolta" title="mivolta"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/prioenergie.svg" alt="prioenergie" title="prioenergie"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/green-planet-energy.svg" alt="Green Planet Energy" title="Green Planet Energy"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/wsw.svg" alt="WSW Energie &amp; Wasser" title="WSW Energie &amp; Wasser"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/gasag.svg" alt="GASAG" title="GASAG"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/swk.svg" alt="SWK Stadtwerke Krefeld" title="SWK Stadtwerke Krefeld"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/rhoenenergie-fulda.svg" alt="RhönEnergie Fulda" title="RhönEnergie Fulda"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/energy-market-solutions.svg" alt="Energy Market Solutions" title="Energy Market Solutions"></div></li>
+<li><div class="vD-card"><img class="vl-gross" src="versorger/stadtwerke-troisdorf.svg" alt="Stadtwerke Troisdorf" title="Stadtwerke Troisdorf"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/sauber-energie.svg" alt="Sauber Energie" title="Sauber Energie"></div></li>
+<li><div class="vD-card"><img class="vl-gross" src="versorger/savin.svg" alt="SAVIN" title="SAVIN"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/e-vita.svg" alt="E.VITA" title="E.VITA"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/polarstern.svg" alt="Polarstern" title="Polarstern"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/stadtwerke-dessau.png" alt="Stadtwerke Dessau" title="Stadtwerke Dessau"></div></li></ul><ul class="versorger-liste" aria-hidden="true"><li><div class="vD-card"><img class="" src="versorger/eon.svg" alt="" title="E.ON"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/enbw.svg" alt="" title="EnBW"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/swm.svg" alt="" title="SWM Stadtwerke München"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/mainova.svg" alt="" title="Mainova"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/enercity.svg" alt="" title="enercity"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/ewe.svg" alt="" title="EWE"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/elli.svg" alt="" title="Elli"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/ostrom.svg" alt="" title="Ostrom"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/badenova.svg" alt="" title="badenova"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/new-energie.svg" alt="" title="NEW Energie"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/mark-e.svg" alt="" title="Mark-E"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/eins.svg" alt="" title="eins energie in sachsen"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/prokon.svg" alt="" title="Prokon"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/enni.svg" alt="" title="ENNI"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/evd.svg" alt="" title="EVD EnergieVersorgung Deutschland"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/staedtische-werke-kassel.svg" alt="" title="Städtische Werke Kassel"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/teag.svg" alt="" title="TEAG Thüringer Energie"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/rheinpower.svg" alt="" title="R(H)EINPOWER"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/lew.svg" alt="" title="LEW Lechwerke"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/stadtwerke-duesseldorf.svg" alt="" title="Stadtwerke Düsseldorf"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/evm.svg" alt="" title="Energieversorgung Mittelrhein"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/energruen.svg" alt="" title="Energrün"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/wemag.svg" alt="" title="WEMAG"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/e-wie-einfach.svg" alt="" title="E WIE EINFACH"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/goldgas.svg" alt="" title="goldgas"></div></li>
+<li><div class="vD-card"><img class="vl-gross" src="versorger/geno-energie.svg" alt="" title="GENO Energie"></div></li>
+<li><div class="vD-card"><img class="vl-gross" src="versorger/dew21.svg" alt="" title="DEW21"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/rabot-energy.svg" alt="" title="rabot.energy"></div></li>
+<li><div class="vD-card"><img class="vl-gross" src="versorger/energie-von-nebenan.svg" alt="" title="Energie von nebenan"></div></li>
+<li><div class="vD-card"><img class="vl-gross" src="versorger/stadtwerke-augsburg.svg" alt="" title="Stadtwerke Augsburg"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/mivolta.svg" alt="" title="mivolta"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/prioenergie.svg" alt="" title="prioenergie"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/green-planet-energy.svg" alt="" title="Green Planet Energy"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/wsw.svg" alt="" title="WSW Energie &amp; Wasser"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/gasag.svg" alt="" title="GASAG"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/swk.svg" alt="" title="SWK Stadtwerke Krefeld"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/rhoenenergie-fulda.svg" alt="" title="RhönEnergie Fulda"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/energy-market-solutions.svg" alt="" title="Energy Market Solutions"></div></li>
+<li><div class="vD-card"><img class="vl-gross" src="versorger/stadtwerke-troisdorf.svg" alt="" title="Stadtwerke Troisdorf"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/sauber-energie.svg" alt="" title="Sauber Energie"></div></li>
+<li><div class="vD-card"><img class="vl-gross" src="versorger/savin.svg" alt="" title="SAVIN"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/e-vita.svg" alt="" title="E.VITA"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/polarstern.svg" alt="" title="Polarstern"></div></li>
+<li><div class="vD-card"><img class="" src="versorger/stadtwerke-dessau.png" alt="" title="Stadtwerke Dessau"></div></li></ul></div></div></div>
+<div class="vlabel"><b>Variante E</b> – Dunkler Schriftblock<small>Nur Text in der Überschriften-Schrift auf Dunkelblau, E.ON groß oben in der Mitte.</small></div>
+<div class="vE"><p class="versorger-titel">Wir vermitteln Tarife unter anderem von&nbsp;…</p>
+<p class="vE-top">E.ON</p>
+<p class="vE-namen"><span>EnBW</span> <span>SWM</span> <span>Mainova</span> <span>enercity</span> <span>EWE</span> <span>Elli</span> <span>Ostrom</span> <span>badenova</span> <span>NEW Energie</span> <span>Mark-E</span> <span>eins energie in sachsen</span> <span>Prokon</span> <span>ENNI</span> <span>EVD</span> <span>Städtische Werke Kassel</span> <span>TEAG</span> <span>R(H)EINPOWER</span> <span>LEW Lechwerke</span> <span>Stadtwerke Düsseldorf</span> <span>evm</span> <span>Energrün</span> <span>WEMAG</span> <span>E WIE EINFACH</span> <span>goldgas</span> <span>GENO Energie</span> <span>DEW21</span> <span>rabot.energy</span> <span>Energie von nebenan</span> <span>Stadtwerke Augsburg</span> <span>mivolta</span> <span>prioenergie</span> <span>Green Planet Energy</span> <span>WSW</span> <span>GASAG</span> <span>SWK Krefeld</span> <span>RhönEnergie Fulda</span> <span>Energy Market Solutions</span> <span>Stadtwerke Troisdorf</span> <span>Sauber Energie</span> <span>SAVIN</span> <span>E.VITA</span> <span>Polarstern</span> <span>Stadtwerke Dessau</span></p></div>
+</body></html>
